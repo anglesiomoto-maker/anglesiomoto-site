@@ -186,6 +186,7 @@ form>*{min-width:0}
  #accueil p[data-cap="titre"]{font-size:26px !important}
  section{padding-left:18px !important;padding-right:18px !important}
  header > div{padding-left:18px !important;padding-right:18px !important}
+ nav{font-size:16px !important;gap:10px 18px !important}
  form{padding:20px !important;grid-template-columns:1fr !important;flex:1 1 100% !important;min-width:0 !important;box-sizing:border-box}
  [style*="flex: 1 1 480px"],[style*="flex: 1 1 420px"],[style*="flex: 1 1 360px"]{flex-basis:100% !important;min-width:0}
 }
