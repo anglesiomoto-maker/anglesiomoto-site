@@ -859,7 +859,7 @@ form>*{min-width:0}
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #BDBDBD">Descriveteci la vostra moto e allegate qualche foto. Valuteremo la proposta e vi ricontatteremo rapidamente per telefono o e-mail.</p>
 <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #BDBDBD">Per una stima corretta, aggiungete foto dei due lati, del contachilometri e del libretto.</p>
 </div>
-<form action="/it/merci.html" data-netlify="true" enctype="multipart/form-data" method="POST" name="vendre" netlify-honeypot="bot-field" style="flex: 2 1 560px; background: #000000; border-top: 6px solid #FFFFFF; border-radius: 6px; padding: 32px; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px"><p style="display:none"><input autocomplete="off" name="bot-field" tabindex="-1"/></p><input name="langue" type="hidden" value="IT"/><input name="form-name" type="hidden" value="vendre"/>
+<form action="https://funny-puffpuff-28f423.netlify.app/it/merci.html" data-merci="/it/merci.html" data-netlify="true" enctype="multipart/form-data" method="POST" name="vendre" netlify-honeypot="bot-field" style="flex: 2 1 560px; background: #000000; border-top: 6px solid #FFFFFF; border-radius: 6px; padding: 32px; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px"><p style="display:none"><input autocomplete="off" name="bot-field" tabindex="-1"/></p><input name="langue" type="hidden" value="IT"/><input name="form-name" type="hidden" value="vendre"/>
 <label class="f">Nome e cognome<input name="nom" required="" type="text"/></label>
 <label class="f">Telefono<input name="telephone" required="" type="tel"/></label>
 <label class="f">E-mail<input name="email" required="" type="email"/></label>
@@ -914,7 +914,7 @@ Trascinate qui le foto o cliccate per sceglierle
 </div>
 
 </div>
-<form action="/it/merci.html" data-netlify="true" enctype="multipart/form-data" method="POST" name="recherche" netlify-honeypot="bot-field" style="background: #000000; border-top: 6px solid #FFFFFF; border-radius: 6px; padding: 32px; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px"><p style="display:none"><input autocomplete="off" name="bot-field" tabindex="-1"/></p><input name="langue" type="hidden" value="IT"/><input name="form-name" type="hidden" value="recherche"/>
+<form action="https://funny-puffpuff-28f423.netlify.app/it/merci.html" data-merci="/it/merci.html" data-netlify="true" enctype="multipart/form-data" method="POST" name="recherche" netlify-honeypot="bot-field" style="background: #000000; border-top: 6px solid #FFFFFF; border-radius: 6px; padding: 32px; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px"><p style="display:none"><input autocomplete="off" name="bot-field" tabindex="-1"/></p><input name="langue" type="hidden" value="IT"/><input name="form-name" type="hidden" value="recherche"/>
 <h3 style="grid-column: 1 / -1; margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 800; font-size: 24px">Avvia una ricerca</h3>
 <label class="f">Nome e cognome<input name="nom" required="" type="text"/></label>
 <label class="f">Telefono<input name="telephone" required="" type="tel"/></label>
@@ -944,7 +944,7 @@ Trascinate qui i file o cliccate per sceglierli: foto dei due lati e del contach
 <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #BDBDBD">Indicateci la vostra moto e di cosa ha bisogno. Vi richiameremo per fissare un orario e, se necessario, farvi un preventivo.</p>
 <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #BDBDBD">Officina aperta dal lunedì al venerdì, 9-18 orario continuato.</p>
 </div>
-<form action="/it/merci.html" data-netlify="true" method="POST" name="rdv" netlify-honeypot="bot-field" style="flex: 2 1 560px; background: #000000; border-top: 6px solid #FFFFFF; border-radius: 6px; padding: 32px; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px"><p style="display:none"><input autocomplete="off" name="bot-field" tabindex="-1"/></p><input name="langue" type="hidden" value="IT"/><input name="form-name" type="hidden" value="rdv"/>
+<form action="https://funny-puffpuff-28f423.netlify.app/it/merci.html" data-merci="/it/merci.html" data-netlify="true" method="POST" name="rdv" netlify-honeypot="bot-field" style="flex: 2 1 560px; background: #000000; border-top: 6px solid #FFFFFF; border-radius: 6px; padding: 32px; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px"><p style="display:none"><input autocomplete="off" name="bot-field" tabindex="-1"/></p><input name="langue" type="hidden" value="IT"/><input name="form-name" type="hidden" value="rdv"/>
 <label class="f">Nome e cognome<input name="nom" required="" type="text"/></label>
 <label class="f">Telefono<input name="telephone" required="" type="tel"/></label>
 <label class="f">E-mail<input name="email" required="" type="email"/></label>
@@ -1032,6 +1032,13 @@ lb.querySelector('.x').onclick=close;lb.querySelector('.pv').onclick=function(e)
 document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1);});
 var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',function(e){if(sx===null)return;var d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(i+(d<0?1:-1));sx=null;});
 if(document.readyState==='complete')prep();else window.addEventListener('load',prep);})();
+</script>
+<script>
+(function(){var SENDING="Invio…";[].forEach.call(document.querySelectorAll('form[data-merci]'),function(f){
+f.addEventListener('submit',function(e){if(!window.fetch||!window.FormData)return;e.preventDefault();
+var b=f.querySelector('button[type=submit]');if(b){b.disabled=true;b.dataset.t=b.textContent;b.textContent=SENDING;}
+fetch(f.action,{method:'POST',body:new FormData(f),mode:'no-cors'}).then(function(){location.href=f.getAttribute('data-merci');})
+.catch(function(){HTMLFormElement.prototype.submit.call(f);});});});})();
 </script>
 </body>
 </html>

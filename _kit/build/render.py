@@ -3,6 +3,8 @@ from bs4 import BeautifulSoup, NavigableString, Tag, Comment
 
 SRC = '/home/claude/site4/project'
 OUT = '/home/claude/export'
+# Les formulaires sont reçus par Netlify Forms (gratuit) sur l'ancien projet Netlify ; le site lui-même est servi par Cloudflare Pages.
+FORMS_HOST = 'https://funny-puffpuff-28f423.netlify.app'
 DOMAIN = 'https://anglesiomoto.com'
 LANGS = [('fr', 'Main.dc.html', ''), ('en', 'Main-en.dc.html', 'en/'), ('it', 'Main-it.dc.html', 'it/'), ('es', 'Main-es.dc.html', 'es/')]
 FILE2URL = {f: '/' + p for _, f, p in LANGS}
@@ -125,7 +127,8 @@ def build(lang, fname, prefix):
             continue
         form['name'] = sid
         form['method'] = 'POST'
-        form['action'] = f'/{prefix}merci.html'
+        form['action'] = f'{FORMS_HOST}/{prefix}merci.html'
+        form['data-merci'] = f'/{prefix}merci.html'
         form['data-netlify'] = 'true'
         form['netlify-honeypot'] = 'bot-field'
         if form.find('input', attrs={'type': 'file'}):
@@ -207,6 +210,14 @@ document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))
 var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',function(e){if(sx===null)return;var d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(i+(d<0?1:-1));sx=null;});
 if(document.readyState==='complete')prep();else window.addEventListener('load',prep);})();
 </script>""" .replace('__L0__',LB[0]).replace('__L1__',LB[1]).replace('__L2__',LB[2]).replace('__L3__',LB[3])
+
+    sendjs = """<script>
+(function(){var SENDING=__S__;[].forEach.call(document.querySelectorAll('form[data-merci]'),function(f){
+f.addEventListener('submit',function(e){if(!window.fetch||!window.FormData)return;e.preventDefault();
+var b=f.querySelector('button[type=submit]');if(b){b.disabled=true;b.dataset.t=b.textContent;b.textContent=SENDING;}
+fetch(f.action,{method:'POST',body:new FormData(f),mode:'no-cors'}).then(function(){location.href=f.getAttribute('data-merci');})
+.catch(function(){HTMLFormElement.prototype.submit.call(f);});});});})();
+</script>""".replace('__S__', json.dumps({'fr': 'Envoi…', 'en': 'Sending…', 'it': 'Invio…', 'es': 'Enviando…'}[lang], ensure_ascii=False))
     resp = """<style>
 html{scroll-behavior:smooth}
 .f{min-width:0}.f input,.f select,.f textarea{width:100%;min-width:0}
@@ -245,6 +256,7 @@ form>*{min-width:0}
 {body.decode()}
 {script}
 {lightbox}
+{sendjs}
 </body>
 </html>
 """
