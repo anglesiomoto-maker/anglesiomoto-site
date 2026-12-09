@@ -1,0 +1,67 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Main-en.dc.html": {
+      "expand": "fill",
+      "h": 8000,
+      "is_interactive": true,
+      "title": "Home (EN)",
+      "w": 1440,
+      "x": 1600,
+      "y": 0
+    },
+    "Main-es.dc.html": {
+      "expand": "fill",
+      "h": 8000,
+      "is_interactive": true,
+      "title": "Inicio (ES)",
+      "w": 1440,
+      "x": 4800,
+      "y": 0
+    },
+    "Main-it.dc.html": {
+      "expand": "fill",
+      "h": 8000,
+      "is_interactive": true,
+      "title": "Home (IT)",
+      "w": 1440,
+      "x": 3200,
+      "y": 0
+    },
+    "Main.dc.html": {
+      "expand": "fill",
+      "h": 8000,
+      "is_interactive": true,
+      "title": "Accueil (FR)",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-12-05T20:12:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "notes": {
+    "todo": {
+      "fill": "orange",
+      "text": "À compléter : photos de la Svartpilen et de la MV Agusta, photos des apéros bécane (Instagram ou AirDrop), numéro du stand Rétromobile, 3 avis Google à mettre en avant, année de la Honda CRE 250, prix actuel de la MV Agusta, date de l'Apéro Bécane #1 et du prochain, lien Facebook, tarif de la recherche à la carte. Photos sélectionnées : dossier « Photos site Anglesio » sur le Bureau. Les trois formulaires (rendez-vous, vendre ma moto, recherche) seront branchés sur anglesiomoto@gmail.com à la mise en ligne. Versions anglaise, italienne et espagnole : à regénérer après chaque changement du texte français. Tarif de la réfection de carburateurs à préciser.",
+      "w": 360,
+      "x": 6400,
+      "y": 0
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "Main-en.dc.html",
+    "Main-it.dc.html",
+    "Main-es.dc.html"
+  ],
+  "pages": [],
+  "title": "Site Anglesio Moto"
+}

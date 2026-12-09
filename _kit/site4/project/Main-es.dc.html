@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Anglesio Moto — Inicio</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100..125,400..900;1,100..125,400..900&amp;family=Signika:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#000000}
+a{color:#FFFFFF}a:hover{color:#BDBDBD}
+.z img{transition:transform .5s ease}.z:hover img{transform:scale(1.05)}
+.f{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500}
+.f input,.f select,.f textarea{border:1px solid #444444;border-radius:4px;padding:12px;font:inherit;font-weight:400;min-height:44px;box-sizing:border-box;background:#111111;color:#FFFFFF}
+.d .f input,.d .f select,.d .f textarea{background:#000000;border-color:#444444;color:#FFFFFF}
+</style>
+</helmet>
+<div style="width: 100%; background: #000000; color: #FFFFFF; font-family: Signika, system-ui, sans-serif">
+
+<header style="border-bottom: 1px solid #E4E2DF">
+<div style="max-width: 1280px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="#accueil" style="display: flex; align-items: center; gap: 12px; text-decoration: none">
+<img src="/_blob/09da8030a7e3d8689a8b20a08185de0d" alt="" style="height: 40px; width: auto">
+<span style="font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 22px; letter-spacing: 0.04em; color: #FFFFFF">ANGLESIO MOTO</span>
+</a>
+<nav aria-label="Navegación principal" style="display: flex; flex-wrap: wrap; gap: 20px; font-size: 15px; font-weight: 600">
+<a href="#motos" style="color: #FFFFFF; text-decoration: none">Motos en venta</a>
+<a href="#vendues" style="color: #FFFFFF; text-decoration: none">Ya vendidas</a>
+<a href="#avis" style="color: #FFFFFF; text-decoration: none">Opiniones</a>
+<a href="#atelier" style="color: #FFFFFF; text-decoration: none">El taller</a>
+<a href="#histoire" style="color: #FFFFFF; text-decoration: none">Nuestra historia</a>
+<a href="#vendre" style="color: #FFFFFF; text-decoration: none">Vender mi moto</a>
+<a href="#recherche" style="color: #FFFFFF; text-decoration: none">Búsqueda a medida</a>
+<a href="#evenements" style="color: #FFFFFF; text-decoration: none">Eventos</a>
+<a href="#studio" style="color: #FFFFFF; text-decoration: none">Anglesio Studio</a>
+<a href="#rdv" style="color: #FFFFFF; text-decoration: none">Cita</a>
+<a href="https://anglesiomoto.bigcartel.com" style="color: #FFFFFF; text-decoration: none">Tienda</a>
+<a href="#contact" style="color: #FFFFFF; text-decoration: none">Contacto</a>
+</nav>
+<div role="group" aria-label="Idioma del sitio" style="display: flex; gap: 4px; font-family: Signika, sans-serif; font-size: 14px; font-weight: 600">
+<a href="Main.dc.html" lang="fr" style="border: 1px solid #444444; color: #FFFFFF; padding: 5px 9px; border-radius: 3px; text-decoration: none">FR</a>
+<a href="Main-en.dc.html" lang="en" style="border: 1px solid #444444; color: #FFFFFF; padding: 5px 9px; border-radius: 3px; text-decoration: none">EN</a>
+<a href="Main-it.dc.html" lang="it" style="border: 1px solid #444444; color: #FFFFFF; padding: 5px 9px; border-radius: 3px; text-decoration: none">IT</a>
+<a href="Main-es.dc.html" aria-current="true" lang="es" style="background: #FFFFFF; color: #000000; padding: 6px 10px; border-radius: 3px; text-decoration: none">ES</a>
+</div>
+</div>
+</header>
+
+<section id="accueil" aria-label="Inicio" style="position: relative; height: 760px; overflow: hidden; background: #000000">
+<sc-for list="{{slides}}" as="sl" hint-placeholder-count="1">
+<img src="{{sl.img}}" alt="{{sl.alt}}" style="{{sl.style}}">
+</sc-for>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0.15) 40%, rgba(0,0,0,0.25) 60%, rgba(0,0,0,0.85) 100%)"></div>
+<div style="position: relative; height: 100%; max-width: 1280px; margin: 0 auto; padding: 56px 32px 40px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 720px">
+<p style="margin: 0; font-family: Signika, sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 0.14em; color: #FFFFFF">EL PLACER DE LO CLÁSICO, LA FIABILIDAD MODERNA</p>
+<h1 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 64px; line-height: 1.02; color: #FFFFFF">Mecánico artesano&nbsp;</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px">
+<a href="#rdv" style="background: #FFFFFF; color: #000000; font-weight: 600; padding: 14px 24px; border-radius: 4px; text-decoration: none">Pedir cita</a>
+<a href="#motos" style="background: rgba(0,0,0,0.35); border: 2px solid #FFFFFF; color: #FFFFFF; font-weight: 600; padding: 12px 22px; border-radius: 4px; text-decoration: none">Ver motos en venta</a>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-end; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 10px; flex: 1 1 420px">
+<p style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 112%; font-size: 36px; line-height: 1.05; color: #FFFFFF; text-transform: uppercase">{{cur.titre}}</p>
+<p style="margin: 0; font-size: 16px; color: #E0E0E0">{{cur.texte}}</p>
+<div role="group" aria-label="Elegir una imagen" style="display: flex; gap: 8px; padding-top: 12px">
+<sc-for list="{{slides}}" as="d" hint-placeholder-count="5">
+<button type="button" onClick="{{d.go}}" aria-label="{{d.label}}" style="width: 44px; height: 24px; padding: 0; background: transparent; border: 0; cursor: pointer; display: flex; align-items: center"><span style="{{d.bar}}"></span></button>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; gap: 12px; align-items: center">
+<button type="button" onClick="{{prev}}" aria-label="Imagen anterior" style="width: 48px; height: 48px; background: rgba(0,0,0,0.35); border: 1px solid #FFFFFF; color: #FFFFFF; border-radius: 4px; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"></path></svg></button>
+<button type="button" onClick="{{next}}" aria-label="Imagen siguiente" style="width: 48px; height: 48px; background: rgba(0,0,0,0.35); border: 1px solid #FFFFFF; color: #FFFFFF; border-radius: 4px; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"></path></svg></button>
+<a href="{{cur.lien}}" style="background: #FFFFFF; color: #000000; font-weight: 600; padding: 14px 22px; border-radius: 4px; text-decoration: none; white-space: nowrap">{{cur.cta}} →</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="retromobile" aria-label="Rétromobile 2027" style="background: #FFFFFF; color: #000000; padding: 40px 32px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: center; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 8px; flex: 1 1 480px">
+<p style="margin: 0; font-family: Signika, sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.14em; color: #4D4D4D">VISÍTANOS</p>
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 40px; line-height: 1.05">RÉTROMOBILE 2027</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.5">Del 3 al 7 de febrero de 2027 en París. Anglesio Moto expone en el espacio de motos: ven a vernos para descubrir nuestras máquinas y hablar de mecánica.</p>
+</div>
+<a href="https://www.retromobile.com" style="background: #000000; color: #FFFFFF; font-weight: 600; padding: 16px 28px; border-radius: 4px; text-decoration: none">Compra tus entradas</a>
+</div>
+</section>
+
+<section id="motos" style="padding: 80px 32px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: flex-end">
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 40px; color: #FFFFFF">MOTOS EN VENTA</h2>
+<p style="margin: 0; color: #BDBDBD; font-size: 16px">Revisadas en el taller, garantía de 6 meses. Aceptamos tu moto como parte del pago.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px">
+<sc-for list="{{motos}}" as="m" hint-placeholder-count="3">
+<article style="border: 1px solid #333333; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; background: #000000">
+<sc-if value="{{m.img}}" hint-placeholder-val="{{ false }}"><div class="z" style="height: 220px; overflow: hidden"><img src="{{m.img}}" alt="{{m.nom}}" style="width: 100%; height: 220px; object-fit: cover; display: block"></div></sc-if>
+<sc-if value="{{m.sansImg}}" hint-placeholder-val="{{ true }}"><div role="img" aria-label="Foto de la moto próximamente" style="height: 220px; background: #1F1F1F; display: flex; align-items: center; justify-content: center; color: #8A8A8A; font-size: 14px">[FOTO]</div></sc-if>
+<div style="height: 6px; background: #8A8A8A"></div>
+<div style="padding: 20px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 800; font-stretch: 112%; font-size: 22px; color: #FFFFFF">{{m.nom}}</h3>
+<p style="margin: 0; color: #BDBDBD; font-size: 15px">{{m.annee}} · {{m.km}} · {{m.cyl}}</p>
+<p style="margin: 0; color: #BDBDBD; font-size: 15px; line-height: 1.5">{{m.texte}}</p>
+<div style="margin-top: auto; padding-top: 12px; display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<p style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 26px; color: #FFFFFF">{{m.prix}}</p>
+<a href="{{m.url}}" style="font-size: 14px; font-weight: 600">{{m.lien}}</a>
+</div>
+</div>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="vendues" style="background: #0D0D0D; padding: 80px 32px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<p style="margin: 0; font-family: Signika, sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.14em; color: #BDBDBD">PASARON POR NUESTRO TALLER</p>
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 40px; color: #FFFFFF">YA VENDIDAS</h2>
+<p style="margin: 0; color: #BDBDBD; font-size: 16px; line-height: 1.6">Algunas motos excepcionales que hemos preparado y vendido. ¿Buscas la misma? Pídenos una búsqueda a medida.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px">
+<sc-for list="{{vendues}}" as="v" hint-placeholder-count="8">
+<article style="background: #000000; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column">
+<div style="position: relative">
+<sc-if value="{{v.img}}" hint-placeholder-val="{{ false }}"><div class="z" style="height: 180px; overflow: hidden"><img src="{{v.img}}" alt="{{v.nom}}" style="width: 100%; height: 180px; object-fit: cover; display: block"></div></sc-if>
+<sc-if value="{{v.sansImg}}" hint-placeholder-val="{{ true }}"><div role="img" aria-label="Foto de la moto vendida próximamente" style="height: 180px; background: #1F1F1F; display: flex; align-items: center; justify-content: center; color: #8A8A8A; font-size: 14px">[FOTO]</div></sc-if>
+<span style="position: absolute; top: 12px; left: 12px; background: #FFFFFF; color: #000000; font-family: Archivo, sans-serif; font-style: italic; font-weight: 800; font-size: 13px; letter-spacing: 0.08em; padding: 4px 10px; border-radius: 3px">VENDIDA</span>
+</div>
+<div style="padding: 18px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 800; font-stretch: 110%; font-size: 19px; color: #FFFFFF">{{v.nom}}</h3>
+<p style="margin: 0; color: #BDBDBD; font-size: 14px; line-height: 1.5">{{v.texte}}</p>
+</div>
+</article>
+</sc-for>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px; padding-top: 16px">
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 115%; font-size: 26px; color: #FFFFFF">Y TODAS LAS DEMÁS</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0 24px">
+<sc-for list="{{autres}}" as="o" hint-placeholder-count="12">
+<li style="padding: 10px 0; border-bottom: 1px solid #333333; font-size: 15px; color: #BDBDBD">{{o.n}}</li>
+</sc-for>
+</ul>
+</div>
+<a href="#recherche" style="align-self: flex-start; background: #000000; border: 2px solid #FFFFFF; color: #FFFFFF; font-weight: 600; padding: 14px 24px; border-radius: 4px; text-decoration: none">Busco una moto así</a>
+</div>
+</section>
+
+<section id="avis" style="background: #000000; color: #FFFFFF; padding: 80px 32px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-end; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: Signika, sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.14em; color: #BDBDBD">OPINIONES DE GOOGLE</p>
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 40px">LO QUE DICEN NUESTROS CLIENTES</h2>
+</div>
+<div style="display: flex; align-items: center; gap: 20px">
+<p style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-size: 72px; line-height: 1">5,0</p>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div role="img" aria-label="5 de 5 estrellas" style="display: flex; gap: 4px">
+<sc-for list="{{etoiles}}" as="e" hint-placeholder-count="5"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg></sc-for>
+</div>
+<p style="margin: 0; color: #BDBDBD">79 opiniones en Google</p>
+</div>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px">
+<sc-for list="{{avis}}" as="a" hint-placeholder-count="3">
+<blockquote style="margin: 0; background: #141414; border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div aria-hidden="true" style="display: flex; gap: 3px"><sc-for list="{{etoiles}}" as="e" hint-placeholder-count="5"><svg width="16" height="16" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg></sc-for></div>
+<p style="margin: 0; font-size: 17px; line-height: 1.6">{{a.texte}}</p>
+<p style="margin: 0; color: #8A8A8A; font-size: 14px">{{a.auteur}}</p>
+</blockquote>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="https://www.google.com/maps/place/?q=place_id:ChIJmbdglrtz5kcR0LaBuG2qgCI" style="background: #FFFFFF; color: #000000; font-weight: 600; padding: 14px 24px; border-radius: 4px; text-decoration: none">Leer todas nuestras opiniones en Google</a>
+<a href="https://search.google.com/local/writereview?placeid=ChIJmbdglrtz5kcR0LaBuG2qgCI" style="background: #000000; border: 2px solid #FFFFFF; color: #FFFFFF; font-weight: 600; padding: 12px 22px; border-radius: 4px; text-decoration: none">Dejar una opinión</a>
+</div>
+</div>
+</section>
+
+<section id="atelier" style="background: #141414; color: #FFFFFF; padding: 80px 32px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 40px">LOS SERVICIOS DEL TALLER</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px">
+<sc-for list="{{services}}" as="s" hint-placeholder-count="6">
+<div style="background: #1C1C1C; padding: 24px; border-radius: 6px; display: flex; flex-direction: column; gap: 10px">
+<div aria-hidden="true" style="display: flex; gap: 4px"><span style="width: 28px; height: 4px; background: #8A8A8A"></span><span style="width: 16px; height: 4px; background: #4D4D4D"></span></div>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 800; font-size: 21px">{{s.t}}</h3>
+<p style="margin: 0; color: #BDBDBD; line-height: 1.6">{{s.d}}</p>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="histoire" style="background: #0D0D0D; padding: 80px 32px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: Signika, sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.14em; color: #BDBDBD">DESDE 2019</p>
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 40px; line-height: 1.05; color: #FFFFFF">NUESTRA HISTORIA</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #BDBDBD">Benjamin Anglesio empezó en la mecánica a los 15 años. Casi veinte años después, la pasión sigue intacta. Tras varios años en competición, sobre todo en el Rally Dakar, fundó Anglesio Moto en 2019 para dedicarse a lo que más le gusta: las motos clásicas.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #BDBDBD">Hoy el taller es un equipo de tres personas a tiempo completo: Benjamin, Corentin en recepción y Alexandre en mecánica.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #BDBDBD">Nuestra ambición nunca ha cambiado: formar un equipo que resuelve problemas y volver a los valores básicos de la mecánica.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+<li style="display: flex; gap: 12px; align-items: baseline; font-size: 16px; line-height: 1.5; color: #FFFFFF"><span aria-hidden="true" style="flex: none; width: 18px; height: 4px; background: #8A8A8A; transform: translateY(-4px)"></span><span><strong>La precisión</strong>, en cada intervención.</span></li>
+<li style="display: flex; gap: 12px; align-items: baseline; font-size: 16px; line-height: 1.5; color: #FFFFFF"><span aria-hidden="true" style="flex: none; width: 18px; height: 4px; background: #8A8A8A; transform: translateY(-4px)"></span><span><strong>La prevención</strong> : anticiparnos en tu moto en lugar de reparar con prisas.</span></li>
+<li style="display: flex; gap: 12px; align-items: baseline; font-size: 16px; line-height: 1.5; color: #FFFFFF"><span aria-hidden="true" style="flex: none; width: 18px; height: 4px; background: #8A8A8A; transform: translateY(-4px)"></span><span><strong>Restauraciones fieles</strong>, lo más cerca posible de las especificaciones del fabricante.</span></li>
+</ul>
+<div style="background: #000000; border-top: 4px solid #FFFFFF; border-radius: 6px; padding: 20px; display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-size: 20px; color: #FFFFFF">ESTAMOS CONTRATANDO</p>
+<p style="margin: 0; color: #BDBDBD; line-height: 1.6">Buscamos un mecánico de motos para reforzar el equipo. Envía tu candidatura a <a href="mailto:anglesiomoto@gmail.com">anglesiomoto@gmail.com</a>.</p>
+</div>
+</div>
+<ol style="flex: 1 1 480px; list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0">
+<sc-for list="{{histoire}}" as="h" hint-placeholder-count="3">
+<li style="display: flex; gap: 20px">
+<div aria-hidden="true" style="display: flex; flex-direction: column; align-items: center"><span style="width: 16px; height: 16px; border-radius: 50%; background: #8A8A8A; margin-top: 6px"></span><span style="flex: 1; width: 3px; background: #444444"></span></div>
+<div style="padding-bottom: 28px; display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-size: 24px; color: #FFFFFF">{{h.annee}}</p>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 800; font-size: 19px; color: #FFFFFF">{{h.titre}}</h3>
+<p style="margin: 0; color: #BDBDBD; line-height: 1.6">{{h.texte}}</p>
+</div>
+</li>
+</sc-for>
+</ol>
+</div>
+</section>
+
+<section id="galerie" style="padding: 80px 32px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 40px; color: #FFFFFF">EN IMÁGENES</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px">
+<sc-for list="{{photos}}" as="p" hint-placeholder-count="11">
+<div class="z" style="aspect-ratio: 4 / 3; overflow: hidden; border-radius: 6px"><img src="{{p.src}}" alt="{{p.alt}}" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="evenements" style="background: #000000; color: #FFFFFF; padding: 80px 32px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
+<p style="margin: 0; font-family: Signika, sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.14em; color: #BDBDBD">EVENTOS</p>
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 40px; line-height: 1.05">LOS APÉRO BÉCANE</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #BDBDBD">Con regularidad abrimos el taller a los aficionados: tomamos algo, hablamos de mecánica y admiramos las motos, con nuestros socios.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px">
+<sc-for list="{{events}}" as="ev" hint-placeholder-count="2">
+<article style="background: #141414; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column">
+<sc-if value="{{ev.img}}" hint-placeholder-val="{{ true }}"><img src="{{ev.img}}" alt="{{ev.alt}}" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block"></sc-if>
+<sc-if value="{{ev.sansImg}}" hint-placeholder-val="{{ false }}"><div role="img" aria-label="Cartel o foto del evento próximamente" style="aspect-ratio: 1 / 1; background: #1F1F1F; display: flex; align-items: center; justify-content: center; color: #8A8A8A; font-size: 14px"><span style="font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 40px; line-height: 1; color: #FFFFFF; text-align: center">APÉRO<br>BÉCANE</span></div></sc-if>
+<div aria-hidden="true" style="display: flex; flex-direction: column; gap: 3px"><div style="height: 5px; background: #FFFFFF"></div><div style="height: 5px; background: #8A8A8A"></div><div style="height: 3px; background: #4D4D4D"></div></div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: Archivo, sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 0.08em; color: #BDBDBD">{{ev.date}}</p>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 115%; font-size: 26px">{{ev.titre}}</h3>
+<p style="margin: 0; color: #BDBDBD; line-height: 1.6">{{ev.texte}}</p>
+</div>
+</article>
+</sc-for>
+</div>
+<p style="margin: 0; color: #BDBDBD">Síguenos en Instagram para que te invitemos al próximo.</p>
+<div style="border: 2px solid #FFFFFF; border-radius: 6px; padding: 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 115%; font-size: 24px">LA TIENDA ANGLESIO MOTO</p>
+<p style="margin: 0; color: #BDBDBD">Camisetas y sudaderas Apéro Bécane, a la venta online.</p>
+</div>
+<a href="https://anglesiomoto.bigcartel.com" style="background: #FFFFFF; color: #000000; font-weight: 700; padding: 14px 24px; border-radius: 4px; text-decoration: none">Ver la tienda</a>
+</div>
+</div>
+</section>
+
+<section id="studio" style="background: #0D0D0D; color: #FFFFFF; padding: 80px 32px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
+<p style="margin: 0; font-family: Signika, sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.14em; color: #BDBDBD">ANGLESIO STUDIO</p>
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 40px; line-height: 1.05">DECORADOS Y VEHÍCULOS PARA TUS RODAJES</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #BDBDBD">Anglesio Studio es nuestra actividad de decoración de plató en torno a las dos y cuatro ruedas. Videoclips, anuncios, películas o sesiones de fotos: alquilamos, entregamos y preparamos motos y coches, construimos el decorado y nos quedamos en el set para que todo salga bien el día del rodaje.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 24px">
+<figure class="z" style="margin: 0; display: flex; flex-direction: column; gap: 10px"><div style="aspect-ratio: 4 / 3; overflow: hidden; border-radius: 6px"><img src="/_blob/ef9a150e24bc36e2ebe70f58737bdfc2" alt="Escaparate decorado para una campaña" style="width: 100%; height: 100%; object-fit: cover; display: block"></div><figcaption style="color: #BDBDBD; font-size: 15px">Escaparate decorado para una campaña</figcaption></figure>
+<figure class="z" style="margin: 0; display: flex; flex-direction: column; gap: 10px"><div style="aspect-ratio: 4 / 3; overflow: hidden; border-radius: 6px"><img src="/_blob/fcd5cec71e44e5c6e44eed2fd9956b35" alt="Coches de época preparados para un rodaje" style="width: 100%; height: 100%; object-fit: cover; display: block"></div><figcaption style="color: #BDBDBD; font-size: 15px">Coches de época preparados para un rodaje</figcaption></figure>
+<figure class="z" style="margin: 0; display: flex; flex-direction: column; gap: 10px"><div style="aspect-ratio: 4 / 3; overflow: hidden; border-radius: 6px"><img src="/_blob/07dac37d8c9fdd620fdb33b16df924ec" alt="Una moto iluminada en el plató" style="width: 100%; height: 100%; object-fit: cover; display: block"></div><figcaption style="color: #BDBDBD; font-size: 15px">Una moto iluminada en el plató</figcaption></figure>
+<figure class="z" style="margin: 0; display: flex; flex-direction: column; gap: 10px"><div style="aspect-ratio: 4 / 3; overflow: hidden; border-radius: 6px"><img src="/_blob/6789ea8c30387e618e522fbbc2a456be" alt="Moto de cross para un videoclip" style="width: 100%; height: 100%; object-fit: cover; display: block"></div><figcaption style="color: #BDBDBD; font-size: 15px">Moto de cross para un videoclip</figcaption></figure>
+<figure class="z" style="margin: 0; display: flex; flex-direction: column; gap: 10px"><div style="aspect-ratio: 4 / 3; overflow: hidden; border-radius: 6px"><img src="/_blob/c4534220f688672a32202c0cbd5c762a" alt="Travelling en circuito para Supreme" style="width: 100%; height: 100%; object-fit: cover; display: block"></div><figcaption style="color: #BDBDBD; font-size: 15px">Travelling en circuito para Supreme</figcaption></figure>
+<figure class="z" style="margin: 0; display: flex; flex-direction: column; gap: 10px"><div style="aspect-ratio: 4 / 3; overflow: hidden; border-radius: 6px"><img src="/_blob/6d7b23ff718f09b430c9686209d6db42" alt="Motos de los años 70 en un estudio de fotografía" style="width: 100%; height: 100%; object-fit: cover; display: block"></div><figcaption style="color: #BDBDBD; font-size: 15px">Motos de los años 70 en un estudio de fotografía</figcaption></figure>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 115%; font-size: 26px">LO QUE HACEMOS</h3>
+<ul style="margin: 0; padding-left: 20px; color: #BDBDBD; line-height: 1.8">
+<li>Alquiler de motos y coches clásicos o modernos</li>
+<li>Entrega, colocación y asistencia en el plató</li>
+<li>Diseño y construcción de decorados en torno a los vehículos</li>
+<li>Dobles y pilotaje para las escenas en moto</li>
+</ul>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 115%; font-size: 26px">HAN CONFIADO EN NOSOTROS</h3>
+<ul style="margin: 0; padding: 0; list-style: none; color: #BDBDBD">
+<li style="padding: 14px 0; border-bottom: 1px solid #2A2A2A">Supreme x Cokney · vídeo con Téléphone Maison</li>
+<li style="padding: 14px 0; border-bottom: 1px solid #2A2A2A">Supreme x Fox x Thibaut Grevet · con Septembre 00</li>
+<li style="padding: 14px 0; border-bottom: 1px solid #2A2A2A">Lilly Wood and The Prick · videoclip «In Love For Last Time»</li>
+<li style="padding: 14px 0; border-bottom: 1px solid #2A2A2A">B Groovy · videoclip con Helmut Production</li>
+<li style="padding: 14px 0; border-bottom: 1px solid #2A2A2A">Emma Peters · doble en moto</li>
+<li style="padding: 14px 0; border-bottom: 1px solid #2A2A2A">Ogee · sesión de fotos</li>
+</ul>
+</div>
+</div>
+<div style="border: 2px solid #FFFFFF; border-radius: 6px; padding: 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 115%; font-size: 24px">TODOS NUESTROS PROYECTOS EN INSTAGRAM</p>
+<p style="margin: 0; color: #BDBDBD">¿Preparas un rodaje? Escríbenos a anglesiomoto@gmail.com.</p>
+</div>
+<a href="https://www.instagram.com/anglesio_studio/" style="background: #FFFFFF; color: #000000; font-weight: 700; padding: 14px 24px; border-radius: 4px; text-decoration: none">Ver @anglesio_studio</a>
+</div>
+</div>
+</section>
+
+<section id="vendre" style="background: #0D0D0D; padding: 80px 32px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: Signika, sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.14em; color: #BDBDBD">COMPRA Y VENTA EN DEPÓSITO</p>
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 40px; line-height: 1.05; color: #FFFFFF">¿VENDES TU MOTO?</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #BDBDBD">Descríbenos tu moto y adjunta algunas fotos. Estudiaremos tu propuesta y te responderemos rápidamente por teléfono o e-mail.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #BDBDBD">Para una tasación justa, añade fotos de los dos lados, del cuentakilómetros y del permiso de circulación.</p>
+</div>
+<form style="flex: 2 1 560px; background: #000000; border-top: 6px solid #FFFFFF; border-radius: 6px; padding: 32px; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px">
+<label class="f">Nombre y apellidos<input type="text" name="nom" required=""></label>
+<label class="f">Teléfono<input type="tel" name="telephone" required=""></label>
+<label class="f">E-mail<input type="email" name="email" required=""></label>
+<label class="f">Marca<input type="text" name="marque" placeholder="Ej. Ducati" required=""></label>
+<label class="f">Modelo<input type="text" name="modele" placeholder="Ej. 900 SS" required=""></label>
+<label class="f">Año<input type="number" name="annee" min="1900" max="2027"></label>
+<label class="f">Kilometraje<input type="number" name="kilometrage" min="0"></label>
+<label class="f">Precio deseado (€)<input type="number" name="prix" min="0"></label>
+<label class="f">Moto a tu nombre<select name="carte_grise"><option>Sí</option><option>No</option></select></label>
+<label class="f" style="grid-column: 1 / -1">Detalles de la moto<textarea name="details" rows="5" placeholder="Estado general, mantenimiento, facturas, modificaciones, accesorios, defectos conocidos…"></textarea></label>
+<label class="f" style="grid-column: 1 / -1">Fotos de la moto (hasta 10)
+<span style="display: flex; flex-direction: column; align-items: center; gap: 8px; border: 2px dashed #555555; border-radius: 6px; padding: 28px; color: #BDBDBD; font-weight: 400; text-align: center">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2"><path d="M4 7h3l2-3h6l2 3h3v12H4z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+Arrastra tus fotos aquí o haz clic para elegirlas
+<input type="file" name="photos" accept="image/*" multiple="" style="font: inherit"></span></label>
+<label style="grid-column: 1 / -1; display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: #BDBDBD; line-height: 1.5"><input type="checkbox" name="accord" required="" style="width: 20px; height: 20px; margin: 0; accent-color: #FFFFFF">Acepto que Anglesio Moto utilice esta información para contactarme sobre mi moto.</label>
+<button type="submit" style="grid-column: 1 / -1; justify-self: start; background: #FFFFFF; color: #000000; border: 0; border-radius: 4px; padding: 14px 28px; font: inherit; font-weight: 600; min-height: 44px; cursor: pointer">Enviar mi propuesta</button>
+</form>
+</div>
+</section>
+
+<section id="recherche" class="d" style="background: #141414; color: #FFFFFF; padding: 80px 32px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px; max-width: 760px">
+<p style="margin: 0; font-family: Signika, sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.14em; color: #BDBDBD">BÚSQUEDA A MEDIDA</p>
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 40px; line-height: 1.05">LA MOTO DE TUS SUEÑOS, LA ENCONTRAMOS POR TI.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #BDBDBD">Un modelo concreto, una clásica rara, una configuración especial: dinos qué buscas y tu presupuesto. Activamos nuestra red, revisamos la moto y te la presentamos.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 24px">
+<sc-for list="{{etapes}}" as="e" hint-placeholder-count="4">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-size: 40px; color: #BDBDBD">{{e.n}}</p>
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 800; font-size: 20px">{{e.t}}</h3>
+<p style="margin: 0; color: #BDBDBD; line-height: 1.6">{{e.d}}</p>
+</div>
+</sc-for>
+</div>
+<form style="background: #000000; border-top: 6px solid #FFFFFF; border-radius: 6px; padding: 32px; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px">
+<h3 style="grid-column: 1 / -1; margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 800; font-size: 24px">Iniciar una búsqueda</h3>
+<label class="f">Nombre y apellidos<input type="text" name="nom" required=""></label>
+<label class="f">Teléfono<input type="tel" name="telephone" required=""></label>
+<label class="f">E-mail<input type="email" name="email" required=""></label>
+<label class="f">Moto que buscas<input type="text" name="moto" placeholder="Marca, modelo, versión" required=""></label>
+<label class="f">Presupuesto máximo (€)<input type="number" name="budget" min="0"></label>
+<label class="f">Años deseados<input type="text" name="annees" placeholder="Ej. de 1990 a 1998"></label>
+<label class="f">Kilometraje máximo<input type="number" name="km_max" min="0"></label>
+<label class="f">Plazo deseado<select name="delai"><option>Lo antes posible</option><option>En 1 a 3 meses</option><option>No tengo prisa</option></select></label>
+<label class="f">Entregar mi moto actual<select name="reprise"><option>No</option><option>Sí</option></select></label>
+<label class="f" style="grid-column: 1 / -1">Tu moto actual, si la entregas (marca, modelo, año, kilometraje)<input type="text" name="moto_reprise" placeholder="Ej. Triumph Tiger 800, 2014, 32.000 km"></label>
+<label class="f" style="grid-column: 1 / -1">Fotos y documentos de tu moto para la entrega
+<span style="display: flex; flex-direction: column; align-items: center; gap: 8px; border: 2px dashed #555555; border-radius: 6px; padding: 28px; color: #BDBDBD; font-weight: 400; text-align: center">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2"><path d="M12 16V4"></path><path d="M7 9l5-5 5 5"></path><path d="M4 16v4h16v-4"></path></svg>
+Arrastra tus archivos aquí o haz clic para elegirlos: fotos de los dos lados y del cuentakilómetros, permiso de circulación, facturas de mantenimiento (imágenes o PDF)
+<input type="file" name="fichiers_reprise" accept="image/*,application/pdf" multiple="" style="font: inherit; color: #BDBDBD"></span></label>
+<label class="f" style="grid-column: 1 / -1">Detalles<textarea name="precisions" rows="4" placeholder="Color, opciones, estado esperado, países de origen aceptados…"></textarea></label>
+<button type="submit" style="grid-column: 1 / -1; justify-self: start; background: #FFFFFF; color: #000000; border: 0; border-radius: 4px; padding: 14px 28px; font: inherit; font-weight: 600; min-height: 44px; cursor: pointer">Enviar mi solicitud de búsqueda</button>
+</form>
+</div>
+</section>
+
+<section id="rdv" style="background: #0D0D0D; padding: 80px 32px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: Signika, sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.14em; color: #BDBDBD">TALLER</p>
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 40px; line-height: 1.05; color: #FFFFFF">PEDIR CITA</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #BDBDBD">Indícanos tu moto y lo que necesita. Te llamaremos para fijar una cita y, si hace falta, darte un presupuesto.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #BDBDBD">Taller abierto de lunes a viernes, de 9 a 18 h sin interrupción.</p>
+</div>
+<form style="flex: 2 1 560px; background: #000000; border-top: 6px solid #FFFFFF; border-radius: 6px; padding: 32px; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px">
+<label class="f">Nombre y apellidos<input type="text" name="nom" required=""></label>
+<label class="f">Teléfono<input type="tel" name="telephone" required=""></label>
+<label class="f">E-mail<input type="email" name="email" required=""></label>
+<label class="f">Marca<input type="text" name="marque" placeholder="Ej. Yamaha" required=""></label>
+<label class="f">Modelo<input type="text" name="modele" placeholder="Ej. XT500" required=""></label>
+<label class="f">Kilometraje<input type="number" name="kilometrage" min="0" required=""></label>
+<label class="f" style="grid-column: 1 / -1">Lo que necesitas<textarea name="message" rows="5" placeholder="Revisión, ruido de motor, neumáticos, frenos, puesta a punto tras el invierno…" required=""></textarea></label>
+<button type="submit" style="grid-column: 1 / -1; justify-self: start; background: #FFFFFF; color: #000000; border: 0; border-radius: 4px; padding: 14px 28px; font: inherit; font-weight: 600; min-height: 44px; cursor: pointer">Solicitar una cita</button>
+</form>
+</div>
+</section>
+
+<section id="contact" style="padding: 80px 32px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 40px; color: #FFFFFF">VEN AL TALLER</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">70 avenue Jean Moulin<br>75014 Paris<br>De lunes a viernes, de 9 a 18 h sin interrupción&nbsp;</p>
+<p style="margin: 0; font-size: 18px"><a href="tel:+33676726008">06 76 72 60 08</a></p>
+<p style="margin: 0; font-size: 18px"><a href="mailto:anglesiomoto@gmail.com">anglesiomoto@gmail.com</a></p>
+</div>
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-family: Archivo, sans-serif; font-style: italic; font-weight: 800; font-size: 24px; color: #FFFFFF">Síguenos</h3>
+<p style="margin: 0; color: #BDBDBD">Nuevas llegadas, restauraciones en curso y la vida del taller.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="https://www.instagram.com/anglesio_moto/" style="display: flex; align-items: center; gap: 10px; border: 2px solid #FFFFFF; border-radius: 4px; padding: 10px 18px; color: #FFFFFF; text-decoration: none; font-weight: 600; min-height: 44px; box-sizing: border-box">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg>Instagram @anglesio_moto</a>
+<a href="https://www.leboncoin.fr/ad/motos/3295625299" style="display: flex; align-items: center; gap: 10px; border: 2px solid #FFFFFF; border-radius: 4px; padding: 10px 18px; color: #FFFFFF; text-decoration: none; font-weight: 600; min-height: 44px; box-sizing: border-box">Nuestros anuncios en Leboncoin</a>
+<a href="https://anglesiomoto.bigcartel.com" style="display: flex; align-items: center; gap: 10px; border: 2px solid #FFFFFF; border-radius: 4px; padding: 10px 18px; color: #FFFFFF; text-decoration: none; font-weight: 600; min-height: 44px; box-sizing: border-box">Tienda online</a>
+</div>
+</div>
+</div>
+</section>
+
+<footer style="background: #000000; color: #FFFFFF">
+<div aria-hidden="true" style="display: flex; flex-direction: column; gap: 4px; padding-top: 4px; background: #000000">
+<div style="height: 8px; background: #FFFFFF"></div>
+<div style="height: 8px; background: #8A8A8A"></div>
+<div style="height: 5px; background: #4D4D4D"></div>
+</div>
+<div style="max-width: 1280px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<div style="display: flex; align-items: center; gap: 12px">
+<img src="/_blob/09da8030a7e3d8689a8b20a08185de0d" alt="" style="height: 36px; width: auto">
+<span style="font-family: Archivo, sans-serif; font-style: italic; font-weight: 900; font-stretch: 125%; font-size: 18px">ANGLESIO MOTO</span>
+</div>
+<p style="margin: 0; font-family: Signika, sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 0.12em; color: #BDBDBD">EL PLACER DE LO CLÁSICO, LA FIABILIDAD MODERNA · 70 AV. JEAN MOULIN, 75014 PARÍS</p>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":7200}}'>
+class Component extends DCLogic {
+componentDidMount() { this.timer = setInterval(() => this.setState((st) => ({ i: (((st && st.i) || 0) + 1) % 5 })), 6000); }
+componentWillUnmount() { clearInterval(this.timer); }
+renderVals() {
+const i = (this.state && this.state.i) || 0;
+const go = (k) => { clearInterval(this.timer); this.setState({ i: k }); this.timer = setInterval(() => this.setState((st) => ({ i: (((st && st.i) || 0) + 1) % 5 })), 6000); };
+const S = [
+{ img: '/_blob/31e258c156c989633af9f934051e66a7', alt: 'Motos en la planta alta del taller, bajo la cristalera', titre: 'El taller bajo la cristalera', texte: '70 avenue Jean Moulin, París 14 · Mantenimiento, mecánica, restauración y venta', cta: 'Nuestros servicios', lien: '#atelier' },
+{ img: '/_blob/5274cbe113d1f093b47f18ea2a160d01', alt: 'Yamaha YZF-R1 de 1999 roja y blanca', titre: 'Yamaha YZF-R1', texte: '1999 · 32.633 km · 1000 cc · 7.500 €', cta: 'Ver la moto', lien: '#motos' },
+{ img: '/_blob/28c0116addb942034d6f044bcef5ba34', alt: 'BMW R60/7 negra con carenado RS', titre: 'BMW R60/7', texte: '1978 · 76.367 km · carenado RS · 3.900 €', cta: 'Ver la moto', lien: '#motos' },
+{ img: '/_blob/1ba84b3e76d5abcdbd83f3e372b0cd44', alt: 'Sustitución de biela en el taller', titre: 'Reconstrucción de motores', texte: 'Metrología, bielas, equilibrado de cigüeñales: todo se hace en nuestro taller.', cta: 'Pedir cita', lien: '#rdv' },
+{ img: '/_blob/dde44a9a47c660420631eb9ea58a6725', alt: 'Suzuki GT750 vendida por el taller', titre: 'Más de 70 motos vendidas', texte: 'Deportivas de los 90, trail míticas, clásicas de los 70.', cta: 'Ya vendidas', lien: '#vendues' }
+];
+const slides = S.map((s, k) => ({ ...s,
+style: 'position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity 1.2s ease, transform 7s ease; opacity: ' + (k === i ? 1 : 0) + '; transform: scale(' + (k === i ? 1.06 : 1) + ')',
+bar: 'display: block; width: 100%; height: 3px; background: ' + (k === i ? '#FFFFFF' : 'rgba(255,255,255,0.4)'),
+label: 'Image ' + (k + 1) + ' : ' + s.titre, go: () => go(k) }));
+return {
+slides, cur: S[i], prev: () => go((i + 4) % 5), next: () => go((i + 1) % 5),
+motos: [
+{ nom: 'MV Agusta Superveloce 1000 Serie Oro', annee: '2024', km: '700 km', cyl: '1000 cm³', texte: 'La serie limitada Oro, una neorretro excepcional.', prix: '52 900 €', url: '#contact', lien: 'Contáctanos', img: '/_blob/06dba37c2b14d6ea02bb299f2d7c7f79', sansImg: false },
+{ nom: 'Yamaha YZF-R1', annee: '1999', km: '32 633 km', cyl: '1000 cm³', texte: 'Deportiva mítica en rojo y blanco, original. Garantía de 6 meses.', prix: '7 500 €', url: 'https://www.leboncoin.fr/ad/motos/3294501961', lien: 'Ver el anuncio', img: '/_blob/5274cbe113d1f093b47f18ea2a160d01', sansImg: false },
+{ nom: 'BMW R60/7', annee: '1978', km: '76 367 km', cyl: '600 cm³', texte: 'Carenado RS, mantenida en el taller, ITV en vigor. Carné A2. Garantía de 6 meses.', prix: '3 900 €', url: 'https://www.leboncoin.fr/ad/motos/3295625299', lien: 'Ver el anuncio', img: '/_blob/28c0116addb942034d6f044bcef5ba34', sansImg: false },
+{ nom: 'Husqvarna Svartpilen 125', annee: '2021', km: '8 681 km', cyl: '125 cm³', texte: 'Muy buen estado, ABS desconectable, escape LeoVince. Lista para rodar.', prix: '3 100 €', url: 'https://www.leboncoin.fr/ad/motos/3295619815', lien: 'Ver el anuncio', img: '/_blob/2386efb312797f05480eac0b53b34f90', sansImg: false }
+],
+vendues: [
+{ nom: 'Honda VFR750R RC30', texte: 'La leyenda del Superbike, un V4 de carreras homologado para la calle.', img: '/_blob/197dc71407fe3673854796efd1d076d3', sansImg: false },
+{ nom: 'Honda VF1000R', texte: '1984. El V4 de carreras homologado para la calle, hoy difícil de encontrar.', img: '/_blob/aa61f09edb443fcb3485fe05af8f816b', sansImg: false },
+{ nom: 'Honda Africa Twin XRV750 RD04', texte: '1990. La trail mítica de los años del París-Dakar.', img: '/_blob/050d3b2e23be8a78089db22ed2231a43', sansImg: false },
+{ nom: 'Yamaha XT500', texte: 'El monocilíndrico legendario del primer París-Dakar.', img: '/_blob/1b0981df78c722c6469e4387e7c3fe02', sansImg: false },
+{ nom: 'Yamaha V-Max 1700', texte: 'La muscle bike japonesa y su V4 de 200 CV.', img: '/_blob/f3e48f47be3f17de4049d1e93503c0d3', sansImg: false },
+{ nom: 'Suzuki GT750', texte: 'El tricilíndrico de dos tiempos refrigerado por agua, apodado «la tetera».', img: '/_blob/dde44a9a47c660420631eb9ea58a6725', sansImg: false },
+{ nom: 'Yamaha XT600 Ténéré 1VJ', texte: '', img: '/_blob/88f60707f3030c83ebfa7ade157f81fa', sansImg: false },
+{ nom: 'Yamaha Ténéré 700', texte: 'La trail moderna con el espíritu de las Ténéré originales.', img: '/_blob/2bbddf80c757db370b2128790d4e4c27', sansImg: false },
+{ nom: 'Honda Africa Twin XRV650 RD03', texte: 'La primerísima Africa Twin, con decoración HRC.', img: '/_blob/065b4a290fdcb3be1aaa1bce34e3a1a2', sansImg: false },
+{ nom: 'Honda Transalp 600 (1988)', texte: 'La trail de carretera polivalente por excelencia.', img: '/_blob/7a6212c8236e65809ddb515bccd63c3a', sansImg: false },
+{ nom: 'Honda NX250', texte: 'La pequeña trail de Honda, ligera y ágil.', img: '/_blob/ccb6c3afcc0e25b511216dd7234a6d94', sansImg: false },
+{ nom: 'Honda XR600R', texte: 'La enduro monocilíndrica indestructible.', img: '/_blob/124c687000cc4b9a28b5bf3ba74e3cbe', sansImg: false },
+{ nom: 'Yamaha TT600', texte: 'El monocilíndrico de Yamaha hecho para el todoterreno.', img: '/_blob/59cd6ed02dc6b62c57a6b23637de439e', sansImg: false },
+{ nom: 'Yamaha TY250', texte: 'La moto de trial de culto de los años 70.', img: '/_blob/596d87d2d6d714d516e0b9470fc4afc1', sansImg: false },
+{ nom: 'Kawasaki W650', texte: 'La bicilíndrica vertical retro con árbol de levas por engranajes cónicos.', img: '/_blob/e66b5dd87aa8efa374ff2f8915bd9936', sansImg: false },
+{ nom: 'Honda Dax ST70', texte: 'El pequeño mito de Honda con chasis de chapa estampada.', img: '/_blob/0d1551284e6ce68ea5f2af43e8ec07c5', sansImg: false },
+{ nom: 'KTM 1190 RC8 R', texte: '2011. La superdeportiva austriaca con motor V2.', img: '/_blob/7414a46a807480dd3f4454648f6e2efa', sansImg: false },
+{ nom: 'Norton Commando 750', texte: 'El icono británico de los 70.', img: '/_blob/2d62fadf8b500a5a0eb316a518ecf40a', sansImg: false },
+{ nom: 'Kawasaki GPZ900R Ninja', texte: '1986. La primerísima Ninja.', img: '/_blob/f0d1eb2342532540b71f5f7fc07dd9f8', sansImg: false },
+{ nom: 'Kawasaki ZX-10 Tomcat', texte: 'La hiperdeportiva de finales de los 80.', img: '/_blob/5ef1ca8d85059ab00aaec9f1311984ab', sansImg: false },
+{ nom: 'Kawasaki ZX-7R', texte: 'La deportiva 750 de referencia de los 90.', img: '/_blob/914c641ec87a6ef9be80bfe5a4933756', sansImg: false }
+],
+histoire: [
+{ annee: '2019', titre: 'Los comienzos en Ivry-sur-Seine', texte: 'Apertura del primer taller en el 34 rue Pierre Rigaud y creación del logo AM con Victor Roucaché.' },
+{ annee: '2023', titre: 'Llegada a París 14', texte: 'El taller se instala en el 27 avenue Jean Moulin.' },
+{ annee: 'Hoy', titre: '70 avenue Jean Moulin', texte: 'El taller actual: mantenimiento, restauración, venta, reconstrucción de motores y suspensiones.' }
+],
+autres: ['Kawasaki ZXR 750 Stinger H1', 'Yamaha V-Max 1200', 'Kawasaki ZRX 1100', 'MV Agusta Stradale 800', 'Honda CR500R', 'Honda CRE 250', 'Honda Africa Twin XRV750 RD07', 'Honda CR480R', 'Honda XR500R réplique Cyril Neveu', 'Honda VFR750 RC36', 'Honda CBR900RR Fireblade (1992)', 'Honda CBR1000F', 'Honda FT500 Ascot', 'Honda XL250S', 'Honda NX650 Dominator', 'Yamaha HL500', 'Yamaha XT500 (1979)', 'Yamaha XTZ750 Super Ténéré', 'Yamaha TX750', 'Yamaha FZR600 Genesis', 'Yamaha YZ400F', 'Yamaha WR250F', 'Yamaha DT250MX', 'Yamaha DT125MX', 'Yamaha DT125LC', 'Yamaha TDR125', 'Yamaha RS125', 'Yamaha Tricker 250', 'Yamaha TW125', 'Kawasaki KX250F (2022)', 'Suzuki GSX-R 750', 'Suzuki DR650 RSE', 'Suzuki RM250 réplique Pastrana', 'Suzuki TS400', 'Suzuki TS125 ER (1981)', 'Triumph Speed Triple T301', 'Triumph Tiger 1050 SE ABS', 'Triumph Tiger 955i', 'Triumph Tiger 800 ABS (2014)', 'BMW R100RS', 'BMW R100RT', 'BMW R65', 'BMW R1200R Classic', 'KTM 950 Adventure', 'KTM 600 LC4 (1988)', 'KTM 250 EXC', 'Ducati Hypermotard 950', 'Ducati Scrambler 800 Urban Enduro', 'Harley-Davidson Sportster XLH 1000 Ironhead (1976)', 'Harley-Davidson Sportster 1200 Custom (2015)', 'Harley-Davidson Sportster 1200 90e anniversaire', 'Harley-Davidson Sportster 883', 'BSA B44 Victor'].map((n) => ({ n })),
+etoiles: [1, 2, 3, 4, 5].map((n) => ({ n })),
+services: [
+{ t: 'Mantenimiento y revisión', d: 'Cambio de aceite, frenos, cadena, neumáticos y revisiones oficiales, todas las marcas.' },
+{ t: 'Mecánica y reparación', d: 'Diagnóstico, motor, carburación, electricidad. Presupuesto claro antes de cualquier trabajo.' },
+{ t: 'Reconstrucción de motores', d: 'Tráenos solo el motor: metrología completa, presupuesto detallado y montaje. Sustitución de bielas y equilibrado de cigüeñales en nuestro taller.' },
+{ t: 'Suspensiones', d: 'Tráenos tus horquillas o amortiguadores: control y mediciones, presupuesto detallado, y luego reconstrucción y montaje.' },
+{ t: 'Motos clásicas', d: 'Puesta en marcha y restauración de clásicas, búsqueda de piezas imposibles.' },
+{ t: 'Compra, venta y recompra', d: 'Motos de ocasión revisadas y con garantía, recompra de tu moto actual.' },
+{ t: 'Matriculación', d: 'Nos encargamos de los trámites de matriculación en Francia al comprar.' },
+{ t: 'Siniestros y peritaje', d: 'Reparación tras siniestro, en contacto con tu seguro y el perito.' }
+],
+etapes: [
+{ n: '01', t: 'Tus requisitos', d: 'Modelo, año, kilometraje, presupuesto, opciones: lo vemos juntos.' },
+{ n: '02', t: 'La búsqueda', d: 'Buscamos en Francia y en el extranjero, entre profesionales y particulares.' },
+{ n: '03', t: 'Revisión de la moto', d: 'Historial, estado mecánico y papeles revisados antes de proponértela.' },
+{ n: '04', t: 'Entrega lista para rodar', d: 'Revisión en el taller y matrícula a tu nombre: solo te queda arrancar.' }
+],
+avis: [
+{ texte: 'Super garage , l’équipe est super et les techniciens savent ce qu’il font . Quelque soit l’ancienne que vous ramenez ils connaissent ! Allez y les yeux fermés . Ils vous rendront votre bécane comme au premier jour .', auteur: 'Nathanaël B.' },
+{ texte: 'Trouver à Paris une équipe sympa et super pro c’est difficile, trouver des supers techniciens en motos anciennes…impossible!. J’ai une z1 de 1974 que je viens de récupérer.. un bonheur total, elle est réglée comme jamais. Merci à vous tous.', auteur: 'Frédéric D.' },
+{ texte: 'Après avoir acheté ma Ténéré XT600z de 1986, je cherche un garagiste capable de la réviser / fiabiliser. […] du très très beau boulot. La moto est fiable, en offroad et onroad, après 4.000km parcourus (tout terrain, autoroute à 130, etc.). […] Du vrai travail d’expert, je recommande à 1000% !', auteur: 'Emilio D.' }
+],
+events: [
+{ date: '09.01.2025', titre: 'Apéro Bécane #2 · Racing', texte: 'Segunda edición en el taller, con Mecanicus, Bapbapbière, Buns Paris, Dans la boîte à gants y Liberty Rider.', img: '/_blob/39670285e19505617734dd5f3a81aa8f', alt: 'Cartel del Apéro Bécane Racing del 9 de enero de 2025', sansImg: false },
+{ date: '2024', titre: 'Apéro Bécane #1', texte: 'La primera edición, organizada con Mecanicus, con una camiseta de coleccionista impresa para la ocasión.', img: '', alt: '', sansImg: true }
+],
+photos: [{ src: '/_blob/7dade555bdcc1c4b1f13add61965bc80', alt: 'Deportivas en la planta alta' }, { src: '/_blob/f928871e7be7e21a44c6a9f63010d0d2', alt: 'Moto bajo la cristalera' }, { src: '/_blob/6648fb0cdb6444e887833529f49c8592', alt: 'El taller de Ivry con dos motos en los elevadores' }, { src: '/_blob/48bc4b77b0ad408ca7223192f2470909', alt: 'Dos Honda Africa Twin' }, { src: '/_blob/132f915de3ac584569ee2511916491ac', alt: 'Ducati roja' }, { src: '/_blob/a28c873d9fa3d92c299d49e88281b291', alt: 'Deportivas de los 90' }, { src: '/_blob/bfa29b907485b47c92376fa5fbf0670c', alt: 'Moto clásica en el elevador' }, { src: '/_blob/7d09cb3e6f9ab0332dce2f1fca8489db', alt: 'Honda deportiva tricolor' }, { src: '/_blob/497340f45dca33b8d1e530d7b1abd3dc', alt: 'Moto clásica verde' }, { src: '/_blob/0a6d72779de40fcfca0e5f48de442c27', alt: 'Yamaha HL500 en preparación' }, { src: '/_blob/76451fc5da8fe6eaf96b289c5a97243a', alt: 'Yamaha Ténéré 700' }]
+};
+}
+}
+</script>
+</body>
+</html>
