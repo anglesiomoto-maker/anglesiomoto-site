@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /merci.html
+Disallow: /en/merci.html
+Disallow: /it/merci.html
+Disallow: /es/merci.html
+Sitemap: https://anglesiomoto.com/sitemap.xml
